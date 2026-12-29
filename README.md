@@ -118,9 +118,3 @@ Responses:
 - `src/mc_model.ts` picks the LangChain chat model based on `AI_PROVIDER`.
 - `src/schema.ts` holds the Zod schema and the inferred `StructuredResponse` type.
 - `src/env.ts` checks that required environment variables are present.
-
-## Notes
-
-- This is a learning and demo project for structured model output, not a production service.
-- CORS is open and there is no authentication or rate limiting, so do not expose it publicly as it is.
-- There are no tests yet, and the only npm script is `dev:server`.
